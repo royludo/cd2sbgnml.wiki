@@ -13,3 +13,7 @@ Notes elements are taken from:
  - `celldesigner:RNA`
  - `celldesigner:AntisenseRNA`
  - `reaction`
+
+### Style
+
+Gradients are not considered.
