@@ -4,7 +4,7 @@ Welcome to the cd2sbgnml wiki!
 
 These are some points you should keep in mind when translating maps from CellDesigner to SBGN. Not everything can be translated properly. But warnings or errors in the report should tell you when things were omitted or changed.
 
-### Notes
+### Notes and annotations
 
 Notes elements are taken from:
  - `model`
@@ -14,6 +14,10 @@ Notes elements are taken from:
  - `celldesigner:gene`
  - `celldesigner:RNA`
  - `celldesigner:AntisenseRNA`
+ - `reaction`
+
+Annotations are taken from:
+ - `species`
  - `reaction`
 
 ### Style
