@@ -15,10 +15,12 @@ Notes elements are taken from:
  - `celldesigner:RNA`
  - `celldesigner:AntisenseRNA`
  - `reaction`
+ - `compartment`
 
 Annotations are taken from:
  - `species`
  - `reaction`
+ - `compartment`
 
 ### Style
 
