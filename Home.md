@@ -18,6 +18,7 @@ Notes elements are taken from:
  - `compartment`
 
 Annotations are taken from:
+ - `model`
  - `species`
  - `reaction`
  - `compartment`
