@@ -1,32 +1,12 @@
 Welcome to the cd2sbgnml wiki!
 
-## Precisions and limitations
+Please be aware of the [limitations](Limitations) of the translator.
 
-These are some points you should keep in mind when translating maps from CellDesigner to SBGN. Not everything can be translated properly. But warnings or errors in the report should tell you when things were omitted or changed.
-
-### Notes and annotations
-
-Notes elements are taken from:
- - `model`
- - `species`
- - `celldesigner:species`
- - `celldesigner:protein`
- - `celldesigner:gene`
- - `celldesigner:RNA`
- - `celldesigner:AntisenseRNA`
- - `reaction`
- - `compartment`
-
-Annotations are taken from:
- - `model`
- - `species`
- - `reaction`
- - `compartment`
-
-### Style
-
-Gradients are not considered.
-
-### Misc
-
- - Links pointing directly to other links are omitted (see re43 and re42 in CellDesigner sample file components44).
+The xsd files in the `schema` directory comes from <https://github.com/funasoul/celldesigner-parser> and underwent the following modifications:
+ * for JAXB to be able to correctly set a `@XmlRootElement` annotation, the Sbml type definition in `sbml-level-2-v4-wo-annotation.xsd` was moved to an anonymous inline definition of the `<sbml>` element.
+ * the initial schemas were preventing any other annotation to be added to the `<annotation>` elements. This was preventing RDF annotations to be added into a CellDesigner file. To correct this, `<xs:any processContents="skip" minOccurs="0" maxOccurs="unbounded"/>` was added to the following CellDesigner types:
+   - `compartmentAnnotationType`
+   - `speciesAnnotationType`
+   - `reactionAnnotationType`
+   - `speciesReferenceAnnotationType`
+   - `modelAnnotationType`
