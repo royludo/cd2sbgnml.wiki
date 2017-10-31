@@ -30,3 +30,13 @@ Gradients are not considered.
  - Links pointing directly to other links are omitted (see re43 and re42 in CellDesigner sample file components44).
 
 ## SBGN -> CellDesigner
+
+ - There will be no difference between brief view and usual view for complexes.
+ - Every glyph will be associated to a different species with only one alias.
+ - Some CellDesigner-specific shapes can only be properly translated from SBGN if a unit of information with adequate text content is provided. Letter case is ignored, meaning "rna", "Rna" and "RNA" will be properly recognized. The needed strings are provided in double quotes:
+   * Receptor: "receptor"
+   * Ion channels: "ion channel"
+   * Truncated protein: "truncated"
+   * RNA: "rna"
+   * Antisense RNA: "asrna"
+   * If no unit of information is provided, it will be assumed that a SBGN macromolecule is a CellDesigner generic protein and a SBGN nucleic acide feature is a CellDesigner gene.
