@@ -28,6 +28,7 @@ Gradients are not considered.
 ### Misc
 
  - Links pointing directly to other links are omitted (see re43 and re42 in CellDesigner sample file components44).
+ - The Unknown logic gate doesn't have any counterpart in SBGN. It is removed and the links associated to it point directly to the process the logic gate was previously pointing to. 
 
 ## SBGN -> CellDesigner
 
