@@ -1,6 +1,6 @@
-## CellDesigner -> SBGN
+These are some points you should keep in mind when translating maps. Not everything can be translated properly. But warnings or errors in the report should tell you when things were omitted or changed.
 
-These are some points you should keep in mind when translating maps from CellDesigner to SBGN. Not everything can be translated properly. But warnings or errors in the report should tell you when things were omitted or changed.
+## CellDesigner -> SBGN
 
 ### Notes and annotations
 
@@ -31,12 +31,13 @@ Gradients are not considered.
 
 ## SBGN -> CellDesigner
 
- - There will be no difference between brief view and usual view for complexes.
- - Every glyph will be associated to a different species with only one alias.
+ - There is no difference between brief view and usual view for complexes (aside from hidden content/border).
+ - Every SBGN glyph is associated to a different CellDesigner species with only one alias.
  - Some CellDesigner-specific shapes can only be properly translated from SBGN if a unit of information with adequate text content is provided. Letter case is ignored, meaning "rna", "Rna" and "RNA" will be properly recognized. The needed strings are the following:
    * Receptor: `receptor`
    * Ion channels: `ion channel`
    * Truncated protein: `truncated`
    * RNA: `rna`
    * Antisense RNA: `asrna`
-   * If no unit of information is provided, it will be assumed that a SBGN macromolecule is a CellDesigner generic protein and a SBGN nucleic acide feature is a CellDesigner gene.
+   * If no unit of information is provided, it is assumed that a SBGN macromolecule is a CellDesigner generic protein and a SBGN nucleic acid feature is a CellDesigner gene.
+ - Perturbing agent glyphs are converted to phenotypes.
