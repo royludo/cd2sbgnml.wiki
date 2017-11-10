@@ -42,3 +42,4 @@ Gradients are not considered.
    * Antisense RNA: `asrna`
    * If no unit of information is provided, it is assumed that a SBGN macromolecule is a CellDesigner generic protein and a SBGN nucleic acid feature is a CellDesigner gene.
  - Perturbing agent glyphs are converted to phenotypes.
+ - Infinite trees of logic gates are possible in SBGN, but not in CellDesigner. Only the logic gates directly linked to a process and glyphs directly linked to those logic gates can be translated and kept. Further connections to other glyphs are lost.
