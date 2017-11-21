@@ -6,8 +6,8 @@ Please be aware of the [limitations](Limitations) of the translator.
 
 ## Translation examples and results comparison
 
-Some pages dedicated to showcasing the translator on different maps.
- - CellDesigner example sheet
+Some pages dedicated to showcasing the translator capabilities and its limitations on different maps.
+ - [CellDesigner reference sheet](CellDesigner Reference Sheet)
  - SBGN PD example sheet
  - Cell cycle map
  - Part of ACSN
