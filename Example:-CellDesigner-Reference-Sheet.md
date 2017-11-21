@@ -8,18 +8,61 @@ This example file is one of the samples distributed with CellDesigner. It is cal
 <td>The translated SBGN exported from Newt</td>
 </tr>
 <tr>
-<td>[[/images/example_components44/components44_original.png]]</td>
-<td>[[/images/example_components44/sbgn_newt.png]]</td>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/components44_original.png" width="500px"></td>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/sbgn_newt.png" width="500px"></td>
 </tr>
 <tr>
 <td>The translated SBGN exported from the SBGN rendering webservice</td>
 <td>The translated SBGN exported from Vanted</td>
 </tr>
 <tr>
-<td>[[/images/example_components44/sbgn_webrender.png]]</td>
-<td>[[/images/example_components44/sbgn_vanted.png]]</td>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/sbgn_webrender.png" width="500px"></td>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/sbgn_vanted.png" width="500px"></td>
 </tr>
 </table>
 
 
 ## Highlights
+
+### Proteins
+
+
+<table>
+<tr>
+<td>CellDesigner</td>
+<td>Newt</td>
+</tr>
+<tr>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl1_cd.png" width="500px"></td>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl1_newt.png" width="500px"></td>
+</tr>
+<tr>
+<td>SBGN rendering webservice</td>
+<td>Vanted</td>
+</tr>
+<tr>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl1_webrender.png"  width="500px"></td>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl1_vanted.png"  width="500px"></td>
+</tr>
+</table>
+
+### Other glyphs and state variables
+
+<table>
+<tr>
+<td>CellDesigner</td>
+<td>Newt</td>
+</tr>
+<tr>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl2_cd.png" width="500px"></td>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl2_newt.png" width="500px"></td>
+</tr>
+<tr>
+<td>SBGN rendering webservice</td>
+<td>Vanted</td>
+</tr>
+<tr>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl2_webrender.png"  width="500px"></td>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl2_vanted.png"  width="500px"></td>
+</tr>
+</table>
