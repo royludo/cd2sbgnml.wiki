@@ -7,7 +7,7 @@ Please be aware of the [limitations](Limitations) of the translator.
 ## Translation examples and results comparison
 
 Some pages dedicated to showcasing the translator capabilities and its limitations on different maps.
- - [CellDesigner reference sheet](CellDesigner Reference Sheet)
+ - [CellDesigner reference sheet](https://github.com/royludo/cd2sbgnml/wiki/Example:-CellDesigner-Reference-Sheet)
  - SBGN PD example sheet
  - Cell cycle map
  - Part of ACSN
