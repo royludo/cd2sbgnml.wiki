@@ -66,3 +66,59 @@ This example file is one of the samples distributed with CellDesigner. It is cal
 <td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl2_vanted.png"  width="500px"></td>
 </tr>
 </table>
+
+### Reactions
+
+<table>
+<tr>
+<td>CellDesigner</td>
+<td>Newt</td>
+<td>SBGN rendering webservice</td>
+<td>Vanted</td>
+</tr>
+<tr>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl3_cd.png" width="500px"></td>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl3_newt.png" width="500px"></td>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl3_webrender.png"  width="500px"></td>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl3_vanted.png"  width="500px"></td>
+</tr>
+</table>
+
+### Unknown logic gate
+
+<table>
+<tr>
+<td>CellDesigner</td>
+<td>Newt</td>
+</tr>
+<tr>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl4_cd.png" width="200px"></td>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl4_newt.png" width="200px"></td>
+</tr>
+</table>
+
+### Direct links to other links
+
+<table>
+<tr>
+<td>CellDesigner</td>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl5_cd.png" width="400px"></td>
+</tr>
+<tr>
+<td>Newt</td>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl5_newt.png" width="400px"></td>
+</tr>
+</table>
+
+### Ports
+
+<table>
+<tr>
+<td>CellDesigner</td>
+<td>Newt</td>
+</tr>
+<tr>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl6_cd.png" width="200px"></td>
+<td><img src="https://github.com/royludo/cd2sbgnml/wiki/images/example_components44/hl6_newt.png" width="200px"></td>
+</tr>
+</table>
