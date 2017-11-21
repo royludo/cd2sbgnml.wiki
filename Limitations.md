@@ -1,5 +1,12 @@
 These are some points you should keep in mind when translating maps. Not everything can be translated properly. But warnings or errors in the report should tell you when things were omitted or changed.
 
+## For both translations
+
+### Style
+
+Gradients are not considered.
+
+
 ## CellDesigner -> SBGN
 
 ### Notes and annotations
@@ -21,10 +28,6 @@ Annotations are taken from:
  - `reaction`
  - `compartment`
 
-### Style
-
-Gradients are not considered.
-
 ### Misc
 
  - Links pointing directly to other links are omitted (see re43 and re42 in CellDesigner sample file components44).
@@ -32,8 +35,8 @@ Gradients are not considered.
 
 ## SBGN -> CellDesigner
 
- - There is no difference between brief view and usual view for complexes (aside from hidden content/border).
- - Every SBGN glyph is associated to a different CellDesigner species with only one alias.
+### Shapes and glyph classes
+
  - Some CellDesigner-specific shapes can only be properly translated from SBGN if a unit of information with adequate text content is provided. Letter case is ignored, meaning "rna", "Rna" and "RNA" will be properly recognized. The needed strings are the following:
    * Receptor: `receptor`
    * Ion channels: `ion channel`
@@ -42,5 +45,14 @@ Gradients are not considered.
    * Antisense RNA: `asrna`
    * If no unit of information is provided, it is assumed that a SBGN macromolecule is a CellDesigner generic protein and a SBGN nucleic acid feature is a CellDesigner gene.
  - Perturbing agent glyphs are converted to phenotypes.
- - Infinite trees of logic gates are possible in SBGN, but not in CellDesigner. Only the logic gates directly linked to a process and glyphs directly linked to those logic gates can be translated and kept. Further connections to other glyphs are lost.
+
+### Notes and annotations
+
  - Any RDF annotation stored in elements that are included in a complex (no matter the nesting level) **are lost during translation**. CellDesigner doesn't allow annotations for elements in complexes (included species).
+ - Notes and annotations are taken from maps and glyphs only. Process annotations will be used for `<reaction>`. Map annotations will be used for the `<model>` element. Glyph annotations will be put into the `<species>` elements.
+
+### Misc
+
+- Infinite trees of logic gates are possible in SBGN, but not in CellDesigner. Only the logic gates directly linked to a process and glyphs directly linked to those logic gates can be translated and kept. Further connections to other glyphs are lost.
+- There is no difference between brief view and usual view for complexes (aside from hidden content/border).
+- Every SBGN glyph is associated to a different CellDesigner species with only one alias.
