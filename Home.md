@@ -1,3 +1,28 @@
 Welcome to the cd2sbgnml wiki!
 
+## Important
+
 Please be aware of the [limitations](Limitations) of the translator.
+
+## Translation examples and results comparison
+
+Some pages dedicated to showcasing the translator on different maps.
+ - CellDesigner example sheet
+ - SBGN PD example sheet
+ - Cell cycle map
+ - Part of ACSN
+ - One sample from Newt
+
+## More useful links
+
+ - Details about the [SBGN-ML format](https://github.com/sbgn/sbgn/wiki/SBGN_ML)
+ - The CellDesigner format [specifications](http://www.celldesigner.org/documents/CellDesigner4ExtensionTagSpecificationE.pdf) (outdated for 4.4)
+ - [SBFC](http://sbfc.sourceforge.net/mediawiki/index.php/Main_Page): a set of translators dedicated to systems biology files convertion.
+ - a super useful webservice for [SBGN rendering](http://sysbioapps.dyndns.org/Home/Services) from command line.
+ - [Newt](http://newteditor.org/): an open-source web editor for SBGN under active development.
+ - [Vanted](http://vanted.org) with [SBGN-ED](https://immersive-analytics.infotech.monash.edu/vanted/addons/sbgn-ed/index.html): a desktop editor for SBGN
+ - yEd-SBGN-ML translator (under development)
+ - Binom
+ - Cytoscape with plugin for SBGN
+ - The celldesigner-parser repository
+ - The gsoc project to translate sbml with layout to sbgn
