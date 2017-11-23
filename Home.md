@@ -20,9 +20,10 @@ Some pages dedicated to showcasing the translator capabilities and its limitatio
  - [SBFC](http://sbfc.sourceforge.net/mediawiki/index.php/Main_Page): a set of translators dedicated to systems biology files convertion.
  - a super useful webservice for [SBGN rendering](http://sysbioapps.dyndns.org/Home/Services) from command line.
  - [Newt](http://newteditor.org/): an open-source web editor for SBGN under active development.
- - [Vanted](http://vanted.org) with [SBGN-ED](https://immersive-analytics.infotech.monash.edu/vanted/addons/sbgn-ed/index.html): a desktop editor for SBGN
+ - [Vanted](http://vanted.org) with [SBGN-ED](https://immersive-analytics.infotech.monash.edu/vanted/addons/sbgn-ed/index.html): a desktop editor for SBGN.
  - yEd-SBGN-ML translator (under development)
- - Binom
- - Cytoscape with plugin for SBGN
- - The celldesigner-parser repository
- - The gsoc project to translate sbml with layout to sbgn
+ - [Cytoscape](http://www.cytoscape.org/): the well known platform for network visualization/analysis.
+   * [BiNoM](https://binom.curie.fr/): a plugin that allows to load files from different systems biology formats (including CellDesigner)
+   * [CySBGN](https://saezlab.github.io/cysbgn/): a plugin to load SBGN files
+ - [celldesigner-parser](https://github.com/funasoul/celldesigner-parser): parse and converts from CellDesigner to SBML Layout.
+ - [SBML2SBGNML](https://github.com/NRNB-GSoC2017-SBML2SBGNML-Converters/SBML2SBGNML): a GSOC project to convert between SBML and SBGN.
