@@ -45,10 +45,11 @@ Annotations are taken from:
    * Antisense RNA: `asrna`
    * If no unit of information is provided, it is assumed that a SBGN macromolecule is a CellDesigner generic protein and a SBGN nucleic acid feature is a CellDesigner gene.
  - Perturbing agent glyphs are converted to phenotypes.
+ - Submaps are converted to phenotypes. The terminals inside the submaps are not translated, and the arcs pointing to each terminal are set to point to the replacing phenotype glyph. Those equivalence arcs are translated to POSITIVE_INFLUENCE.
 
 ### Notes and annotations
 
- - Any RDF annotation stored in elements that are included in a complex (no matter the nesting level) **are lost during translation**. CellDesigner doesn't allow annotations for elements in complexes (included species).
+ - Any RDF annotation stored in elements that are included in a complex (no matter the nesting level) **are lost during translation**. CellDesigner doesn't allow annotations for elements in complexes (so called included species).
  - Notes and annotations are taken from maps and glyphs only. Process annotations will be used for `<reaction>`. Map annotations will be used for the `<model>` element. Glyph annotations will be put into the `<species>` elements.
 
 ### Misc
