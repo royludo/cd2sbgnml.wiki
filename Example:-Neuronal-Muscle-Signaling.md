@@ -13,7 +13,7 @@
 
 ## Highlights
 
-### Association and process glyph placement
+### Association and auxiliary unit position
 
 <table>
 <tr>
