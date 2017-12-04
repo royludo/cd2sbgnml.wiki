@@ -11,7 +11,7 @@ Some pages dedicated to showcasing the translator capabilities and its limitatio
  - SBGN PD example sheet
  - [Cell cycle map](https://github.com/royludo/cd2sbgnml/wiki/Example:-Cell-Cycle-map)
  - Part of ACSN
- - One sample from Newt
+ - [Neuronal muscle signaling](https://github.com/royludo/cd2sbgnml/wiki/Example:-Neuronal-Muscle-Signaling) sample from Newt
 
 ## More useful links
 
