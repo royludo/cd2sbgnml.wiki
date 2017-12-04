@@ -4,7 +4,7 @@ These are some points you should keep in mind when translating maps. Not everyth
 
 ### Style
 
-Gradients are not considered.
+Gradients are not considered. Curved edges are not supported and changed to direct lines.
 
 
 ## CellDesigner -> SBGN
