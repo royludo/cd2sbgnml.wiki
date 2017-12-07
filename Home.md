@@ -6,7 +6,7 @@ Please be aware of the [limitations](Limitations) of the translator.
 
 ## Translation examples and results comparison
 
-Some pages dedicated to showcasing the translator capabilities and its limitations on different maps.
+You will find below some pages dedicated to showcasing the translator capabilities and its limitations on different maps. Some comments and details on the graphical aspects of the translation are also provided.
 
 From CellDesigner to SBGN:
  - [CellDesigner reference sheet](https://github.com/royludo/cd2sbgnml/wiki/Example:-CellDesigner-Reference-Sheet)
