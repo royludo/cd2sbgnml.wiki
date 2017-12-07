@@ -94,6 +94,8 @@ This example file is one of the samples distributed with CellDesigner. It is cal
 
 ### Unknown logic gate
 
+Unknown logic gates have no counterpart in SBGN and cannot be translated properly. To avoid losing too much information, the decision was made to directly link the concerned input entities to the output process.
+
 <table>
 <tr>
 <td>CellDesigner</td>
