@@ -7,10 +7,14 @@ Please be aware of the [limitations](Limitations) of the translator.
 ## Translation examples and results comparison
 
 Some pages dedicated to showcasing the translator capabilities and its limitations on different maps.
+
+From CellDesigner to SBGN:
  - [CellDesigner reference sheet](https://github.com/royludo/cd2sbgnml/wiki/Example:-CellDesigner-Reference-Sheet)
- - SBGN PD example sheet
  - [Cell cycle map](https://github.com/royludo/cd2sbgnml/wiki/Example:-Cell-Cycle-map)
  - Part of ACSN
+
+From SBGN to CellDesigner:
+ - SBGN PD example sheet
  - [Neuronal muscle signaling](https://github.com/royludo/cd2sbgnml/wiki/Example:-Neuronal-Muscle-Signaling) sample from Newt
 
 ## More useful links
