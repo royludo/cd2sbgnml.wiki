@@ -107,6 +107,8 @@ This example file is one of the samples distributed with CellDesigner. It is cal
 
 ### Direct links to other links
 
+Links pointing to other links are only valid for SBGN ER, which is not supported by the translator. Such links will be discarded by the translator.
+
 <table>
 <tr>
 <td>CellDesigner</td>
