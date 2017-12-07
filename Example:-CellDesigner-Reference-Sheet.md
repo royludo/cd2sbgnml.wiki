@@ -120,6 +120,9 @@ This example file is one of the samples distributed with CellDesigner. It is cal
 
 ### Ports
 
+ - Automatic port generation can lead to some change for the links orientation, and some ugly discrepancies depending on how the SBGN is rendered. This is especially true for compact networks. This is due to the ports length being fixed. A more beautiful network can be obtained if enough space is left between every node.
+ - Note that unspecified entities (the `And` in the example below) are sometimes used as a label in some network. They are valid CellDesigner and SBGN entities, and are translated as is, even when wrongly placed. Be careful how you use them.
+
 <table>
 <tr>
 <td>CellDesigner</td>
