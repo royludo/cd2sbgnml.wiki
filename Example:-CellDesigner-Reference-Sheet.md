@@ -1,3 +1,5 @@
+Translation direction: CellDesigner -> SBGN-ML
+
 This example file is one of the samples distributed with CellDesigner. It is called `components44.xml` and is also provided in this repository's samples folder.
 
 ## Full results
@@ -26,6 +28,12 @@ This example file is one of the samples distributed with CellDesigner. It is cal
 
 ### Proteins
 
+ - CellDesigner has representations for 2 things that can't be properly translated to SBGN:
+   * active/inactive state: active entities have a dashed line on the outside of their shape.
+   * hypothetical entities: have a dashed border.
+ - Those 2 variables are lost during the translation.
+ - Anything that isn't a unit of information or a state variable is also not translated (like the binding region box).
+ - The number of multimer unit can be over 2 in CellDesigner and is graphically shown. It is kept in SBGN in the form of a unit of information containing `N:unit count`, as SBGN doesn't graphically represent more than 2 units.
 
 <table>
 <tr>
