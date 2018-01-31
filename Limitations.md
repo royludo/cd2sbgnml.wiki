@@ -51,7 +51,7 @@ Annotations are taken from:
 ### Notes and annotations
 
  - Any RDF annotation stored in elements that are included in a complex (no matter the nesting level) **are lost during translation**. CellDesigner doesn't allow annotations for elements in complexes (so called included species).
- - Notes and annotations are taken from maps and glyphs only. Process annotations will be used for `<reaction>`. Map annotations will be used for the `<model>` element. Glyph annotations will be put into the `<species>` elements.
+ - Notes and annotations are taken from maps and glyphs only (not arcs). Process annotations will be used for `<reaction>`. Map annotations will be used for the `<model>` element. Glyph annotations will be put into the `<species>` elements.
 
 ### Misc
 
