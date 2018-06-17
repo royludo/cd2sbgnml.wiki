@@ -6,6 +6,9 @@ These are some points you should keep in mind when translating maps. Not everyth
 
 Gradients are not considered. Curved edges are not supported and changed to direct lines.
 
+### Misc
+
+The converter was designed for one time translation. Do not use it to convert the same file several times as it will lead to unpredictable results or errors.
 
 ## CellDesigner -> SBGN
 
